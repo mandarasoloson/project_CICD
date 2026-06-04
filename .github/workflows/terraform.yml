@@ -40,7 +40,7 @@ jobs:
         continue-on-error: true
 
       - name: Commentaire du plan dans la PR
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         if: github.event_name == 'pull_request'
         with:
           script: |
